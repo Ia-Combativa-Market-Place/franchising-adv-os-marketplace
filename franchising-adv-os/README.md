@@ -27,4 +27,4 @@ Rode **`/start-franchising`** para configurar o plugin ao perfil do escritório 
 
 ---
 
-© Sbroggio Advocacia & IA Combativa. Licença MIT (ver `LICENSE`).
+© Sbroggio Advocacia & IA Combativa. Licença proprietária (ver `LICENSE`).
